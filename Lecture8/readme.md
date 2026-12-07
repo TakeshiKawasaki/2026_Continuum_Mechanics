@@ -11,6 +11,7 @@ Q&A集
 
 任意の関数 $f$ に対して $\boxed{\mathrm{d} f = \boldsymbol{\nabla} f \cdot \mathrm{d}\mathbf{r}}$
 
+以上訂正しました。申し訳ありませんでした。
 ## 修正履歴  
 N/A
 
