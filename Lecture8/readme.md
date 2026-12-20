@@ -2,6 +2,7 @@
 **内容：**  Reynolds相似則，Euler方程式とBernoulli則
 
 ## Q&A 集 
+https://irradiated-pot-667.notion.site/8-Q-A-43cc4e3a1a4e8039841ed69630bc7208?pvs=73
 ## 修正履歴  
 
 Q&A集
